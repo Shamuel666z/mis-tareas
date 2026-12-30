@@ -2,7 +2,10 @@
 
 Una lista de tareas para Windows, siempre a la vista, con un cuy pixelado que vive de lo que trabajas. Gratis y de código abierto.
 
-![El ropero del cuy](imagenes/ropero.gif)
+<p align="center">
+  <a href="https://bodmotion.netlify.app/recursos.html#mis-tareas"><img src="imagenes/promo.gif" alt="Video de Mis Tareas" width="300"></a><br>
+  <a href="https://bodmotion.netlify.app/recursos.html#mis-tareas">Ver el video con sonido</a>
+</p>
 
 ## Descargar
 
@@ -24,6 +27,10 @@ Tus tareas se guardan en tu PC. No hay cuentas ni se envían a ningún lado.
 | El reloj | Una postal | El ropero |
 |---|---|---|
 | ![](imagenes/reloj.png) | ![](imagenes/postal.png) | ![](imagenes/ropero.png) |
+
+### El ropero
+
+![El ropero del cuy](imagenes/ropero.gif)
 
 ## Para programar
 
