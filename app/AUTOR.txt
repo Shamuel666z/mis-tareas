@@ -1,0 +1,21 @@
+
+             .--.___.----.___.--._
+            /|  |   |    |   |  | `--.
+           /                          `.
+          |       |        |           |
+          |       |        |     o     |      cui cui
+          |       |        |          _/  <
+           \      |        |        ,'
+            `._   |________|     _,'
+               `--uu----------uu'
+
+   MIS TAREAS, hecho por bod
+   https://bodmotion.netlify.app
+   https://github.com/Shamuel666z/mis-tareas
+
+   Copyright (c) 2026 bod (Shamuel666z). Licencia MIT.
+
+   Puedes usarlo, cambiarlo y compartirlo gratis.
+   La unica condicion: deja este aviso y la licencia (LICENCIA.txt)
+   en todas las copias. La idea, el cuy y las postales nacieron aqui.
+

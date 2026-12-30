@@ -1,0 +1,19 @@
+PROGRAMAS DE OTRAS PERSONAS QUE VIENEN CON MIS TAREAS
+
+El codigo de Mis Tareas es libre (licencia MIT, en LICENCIA.txt). El instalador trae ademas estos
+programas, sin cambios. Cada uno tiene su propia licencia y se ejecuta como un programa aparte.
+
+FFmpeg y FFprobe 9.1, compilacion "essentials" de gyan.dev. Licencia GPL v3 (texto en GPL-3.0.txt).
+  Programa y codigo fuente de esa compilacion: https://www.gyan.dev/ffmpeg/builds/
+  Codigo fuente de FFmpeg: https://ffmpeg.org/download.html  y  https://github.com/FFmpeg/FFmpeg
+
+yt-dlp 2026.12.12. Licencia Unlicense; el ejecutable incluye partes con otras licencias, GPL v3 entre ellas.
+  https://github.com/yt-dlp/yt-dlp
+
+Node.js 26.14.0. Licencia MIT y otras.  https://github.com/nodejs/node/blob/main/LICENSE
+
+Python 3.14.7, con Tcl/Tk. Licencia PSF (texto en python\LICENSE.txt).  https://www.python.org
+
+whisper.cpp b5907. Licencia MIT.  https://github.com/ggml-org/whisper.cpp
+Modelos Whisper large-v3-turbo y small, de OpenAI. Licencia MIT.  https://github.com/openai/whisper
+Silero VAD (voz.bin). Licencia MIT.  https://github.com/snakers4/silero-vad

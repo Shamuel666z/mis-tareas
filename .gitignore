@@ -1,0 +1,9 @@
+__pycache__/
+*.exe
+*.mp4
+tareas*.json
+respaldos/
+app/python/
+app/herramientas/
+app/datos/
+programa/
